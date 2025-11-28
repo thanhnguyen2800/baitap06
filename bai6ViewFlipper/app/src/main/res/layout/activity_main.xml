@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnSlideImages"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ví dụ 1: Slide Images with ViewFlipper" />
+
+    <Button
+        android:id="@+id/btnCircleIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Ví dụ 2: Slide Images with CircleIndicator" />
+
+    <Button
+        android:id="@+id/btnViewPager2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Ví dụ 3: Slide Images with ViewPager2" />
+
+    <Button
+        android:id="@+id/btnSliderView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Ví dụ 4: Slide Images with SliderView" />
+
+</LinearLayout>
